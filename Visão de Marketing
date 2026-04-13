@@ -1,0 +1,244 @@
+export default function VisionMarketingSite() {
+  const VisionLogo = ({ compact = false }) => (
+    <div className={`flex items-center ${compact ? "gap-3" : "gap-4"}`}>
+      <div className={`relative ${compact ? "h-12 w-12" : "h-16 w-16"}`}>
+        <svg viewBox="0 0 120 120" className="h-full w-full drop-shadow-[0_0_18px_rgba(34,211,238,0.35)]">
+          <defs>
+            <linearGradient id="visionBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#cbd5e1" />
+              <stop offset="45%" stopColor="#22d3ee" />
+              <stop offset="100%" stopColor="#2563eb" />
+            </linearGradient>
+          </defs>
+          <path d="M10 62 C28 34, 48 20, 72 20 C95 20, 108 33, 112 42 C96 35, 83 33, 68 34 C47 36, 28 45, 10 62 Z" fill="#cbd5e1" opacity="0.95"/>
+          <path d="M14 66 C31 87, 49 99, 72 99 C91 99, 104 89, 111 80 C95 84, 80 85, 63 82 C43 79, 27 73, 14 66 Z" fill="#0f172a" opacity="0.9"/>
+          <circle cx="66" cy="58" r="17" fill="#020617" stroke="#22d3ee" strokeWidth="3"/>
+          <circle cx="71" cy="53" r="5" fill="#67e8f9"/>
+          <path d="M28 84 L49 37 L61 37 L47 84 Z" fill="#e2e8f0"/>
+          <path d="M49 84 L74 42 L95 42 L64 84 Z" fill="url(#visionBlue)"/>
+        </svg>
+      </div>
+      <div>
+        <h1 className={`${compact ? "text-xl" : "text-2xl md:text-3xl"} font-black tracking-wide leading-none`}>
+          <span className="text-white">VISION</span>{" "}
+          <span className="text-cyan-400">MARKETING</span>
+        </h1>
+        <p className={`${compact ? "text-[11px]" : "text-sm"} mt-1 text-white/60`}>
+          Design • Branding • Marketing
+        </p>
+      </div>
+    </div>
+  );
+
+  const services = [
+    {
+      title: "Criação de Logo",
+      description:
+        "Logos modernas, profissionais e marcantes para destacar sua empresa no mercado.",
+    },
+    {
+      title: "Identidade Visual",
+      description:
+        "Paleta de cores, tipografia e visual completo para sua marca passar confiança.",
+    },
+    {
+      title: "Artes para Redes Sociais",
+      description:
+        "Posts, banners e criativos para Instagram, WhatsApp e divulgação online.",
+    },
+    {
+      title: "Sites Profissionais",
+      description:
+        "Landing pages e sites modernos para apresentar sua empresa e gerar clientes.",
+    },
+  ];
+
+  const portfolio = [
+    "Logo moderna para empresa local",
+    "Identidade visual premium",
+    "Banner promocional para rede social",
+    "Landing page comercial",
+  ];
+
+  return (
+    <div className="min-h-screen bg-black text-white">
+      <header className="border-b border-white/10 bg-black/90 backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+          <VisionLogo compact />
+
+          <a
+            href="https://wa.me/5537999524244"
+            className="rounded-2xl border border-cyan-400/40 bg-cyan-400/10 px-5 py-2 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-400/20"
+          >
+            Falar no WhatsApp
+          </a>
+        </div>
+      </header>
+
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(34,211,238,0.2),transparent_35%)]" />
+        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-20 md:grid-cols-2 md:items-center">
+          <div className="relative z-10">
+            <div className="mb-6">
+              <VisionLogo />
+            </div>
+            <span className="mb-4 inline-block rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1 text-sm text-cyan-300">
+              Sua marca com mais presença
+            </span>
+            <h2 className="text-4xl font-black leading-tight md:text-6xl">
+              Criamos marcas que chamam atenção e passam profissionalismo.
+            </h2>
+            <p className="mt-6 max-w-xl text-lg text-white/70">
+              A Vision Marketing desenvolve logos, identidade visual, artes para redes sociais e sites modernos para empresas que querem vender mais e crescer com autoridade.
+            </p>
+
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href="https://wa.me/5537999524244"
+                className="rounded-2xl bg-cyan-400 px-6 py-3 font-bold text-black transition hover:scale-105"
+              >
+                Solicitar orçamento
+              </a>
+              <a
+                href="#servicos"
+                className="rounded-2xl border border-white/15 px-6 py-3 font-bold text-white transition hover:border-cyan-400/50 hover:text-cyan-300"
+              >
+                Ver serviços
+              </a>
+            </div>
+          </div>
+
+          <div className="relative z-10">
+            <div className="rounded-[2rem] border border-cyan-400/20 bg-white/5 p-8 shadow-2xl shadow-cyan-500/10 backdrop-blur">
+              <div className="mb-6 flex items-center gap-3">
+                <div className="h-4 w-4 rounded-full bg-cyan-400" />
+                <div className="h-4 w-4 rounded-full bg-white/30" />
+                <div className="h-4 w-4 rounded-full bg-white/20" />
+              </div>
+
+              <div className="space-y-4">
+                <div className="rounded-2xl border border-white/10 bg-black/40 p-5">
+                  <p className="text-sm text-white/50">Especialidade</p>
+                  <h3 className="mt-2 text-2xl font-bold text-cyan-300">Logo e Branding</h3>
+                  <p className="mt-2 text-white/70">
+                    Visual forte para sua empresa transmitir valor e conquistar clientes.
+                  </p>
+                </div>
+                <div className="grid gap-4 md:grid-cols-2">
+                  <div className="rounded-2xl border border-white/10 bg-black/40 p-5">
+                    <p className="text-3xl font-black text-cyan-300">+100%</p>
+                    <p className="mt-2 text-white/65">Mais presença profissional para sua marca.</p>
+                  </div>
+                  <div className="rounded-2xl border border-white/10 bg-black/40 p-5">
+                    <p className="text-3xl font-black text-cyan-300">24h</p>
+                    <p className="mt-2 text-white/65">Atendimento rápido e direto no WhatsApp.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicos" className="mx-auto max-w-6xl px-6 py-16">
+        <div className="mb-10 text-center">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-300">Serviços</p>
+          <h2 className="mt-3 text-3xl font-black md:text-4xl">O que a Vision Marketing faz</h2>
+          <p className="mt-4 text-white/65">
+            Soluções visuais para empresas que querem crescer com uma imagem forte.
+          </p>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {services.map((service) => (
+            <div
+              key={service.title}
+              className="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-cyan-400/40 hover:bg-cyan-400/5"
+            >
+              <h3 className="text-xl font-bold text-cyan-300">{service.title}</h3>
+              <p className="mt-3 text-white/70">{service.description}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <div className="mb-10 text-center">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-300">Planos</p>
+          <h2 className="mt-3 text-3xl font-black md:text-4xl">Escolha o melhor para sua empresa</h2>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          <div className="rounded-[1.75rem] border border-white/10 bg-white/5 p-6">
+            <h3 className="text-xl font-bold text-cyan-300">Básico</h3>
+            <p className="mt-2 text-white/60">Logo profissional com entrega rápida</p>
+            <p className="mt-6 text-3xl font-black">R$ 49</p>
+            <p className="text-white/50">A partir</p>
+            <a href="https://wa.me/5537999524244" className="mt-6 block text-center rounded-xl border border-white/20 py-2 font-semibold hover:border-cyan-400/40">Escolher plano</a>
+          </div>
+
+          <div className="relative rounded-[1.75rem] border border-cyan-400/40 bg-cyan-400/10 p-6">
+            <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-cyan-400 px-4 py-1 text-xs font-bold text-black">MAIS VENDIDO</span>
+            <h3 className="text-xl font-bold text-cyan-300">Intermediário</h3>
+            <p className="mt-2 text-white/70">Logo + identidade visual completa</p>
+            <p className="mt-6 text-3xl font-black">R$ 129</p>
+            <p className="text-white/60">A partir</p>
+            <a href="https://wa.me/5537999524244" className="mt-6 block text-center rounded-xl bg-cyan-400 py-2 font-bold text-black hover:scale-105">Escolher plano</a>
+          </div>
+
+          <div className="rounded-[1.75rem] border border-white/10 bg-white/5 p-6">
+            <h3 className="text-xl font-bold text-cyan-300">Completo</h3>
+            <p className="mt-2 text-white/60">Tudo + artes para redes sociais</p>
+            <p className="mt-6 text-3xl font-black">R$ 249</p>
+            <p className="text-white/50">A partir</p>
+            <a href="https://wa.me/5537999524244" className="mt-6 block text-center rounded-xl border border-white/20 py-2 font-semibold hover:border-cyan-400/40">Escolher plano</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white/5 py-16">
+        <div className="mx-auto max-w-6xl px-6">
+          <div className="mb-10 text-center">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-300">Portfólio</p>
+            <h2 className="mt-3 text-3xl font-black md:text-4xl">Alguns tipos de projeto</h2>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            {portfolio.map((item) => (
+              <div
+                key={item}
+                className="rounded-[1.75rem] border border-white/10 bg-black/40 p-6"
+              >
+                <div className="mb-4 h-36 rounded-2xl bg-gradient-to-br from-cyan-500/20 to-white/5" />
+                <h3 className="text-lg font-bold">{item}</h3>
+                <p className="mt-2 text-white/60">Projeto visual com foco em apresentação profissional.</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-4xl px-6 py-16">
+        <div className="rounded-[2rem] border border-cyan-400/20 bg-gradient-to-br from-cyan-400/10 to-white/5 p-8 text-center md:p-12">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-300">Atendimento</p>
+          <h2 className="mt-4 text-3xl font-black md:text-5xl">
+            Quer deixar sua empresa com uma imagem mais forte?
+          </h2>
+          <p className="mx-auto mt-5 max-w-2xl text-white/70">
+            Fale agora com a Vision Marketing e solicite sua logo, identidade visual ou site profissional.
+          </p>
+          <a
+            href="https://wa.me/5537999524244"
+            className="mt-8 inline-block rounded-2xl bg-cyan-400 px-8 py-4 text-lg font-black text-black transition hover:scale-105"
+          >
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </section>
+
+      <footer className="border-t border-white/10 px-6 py-8 text-center text-sm text-white/45">
+        © 2026 Vision Marketing • Todos os direitos reservados.
+      </footer>
+    </div>
+  );
+}
